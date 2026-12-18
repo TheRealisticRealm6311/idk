@@ -1,8 +1,8 @@
 [
   {
     "forceZup": false,
-    "mass": 60000,
-    "tensorFactor": 0.05,
+    "mass": 68000,
+    "tensorFactor": 0.2,
     "dragFactor": 12,
     "gearTravelTime": 10,
     "flapsTravelTime": 3,
@@ -781,8 +781,8 @@
           }
         ],
         "suspension": {
-          "stiffness": 1.5,
-          "damping": 1.5
+          "stiffness": 0.4,
+          "damping": 0.1
         }
       },
       {
@@ -859,8 +859,8 @@
           ]
         ],
         "suspension": {
-          "stiffness": 4.0,
-          "damping": 2.5
+          "stiffness": 3.0,
+          "damping": 0.4
         }
       },
       {
@@ -929,8 +929,8 @@
           ]
         ],
         "suspension": {
-          "stiffness": 4.0,
-          "damping": 2.5
+          "stiffness": 3.0,
+          "damping": 0.4
         }
       },
       {
@@ -1139,24 +1139,24 @@
         "dynamicFriction": 0.05,
         "rollingFriction": 1e-05,
         "lockSpeed": 0.008,
-        "damping": 2
+        "damping": 0.5
       },
       "lightwheel": {
         "frictionCoef": 5,
         "dynamicFriction": 0.01,
         "rollingFriction": 1e-05,
         "lockSpeed": 0.008,
-        "damping": 1
+        "damping": 0.5
       },
       "frame": {
         "frictionCoef": 2,
         "dynamicFriction": 0.01,
-        "damping": 1
+        "damping": 0.5
       },
       "airfoil": {
         "frictionCoef": 2,
         "dynamicFriction": 0.01,
-        "damping": 1
+        "damping": 0.5
       }
     },
     "soundSet": "player",
