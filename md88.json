@@ -2,8 +2,8 @@
   {
     "forceZup": false,
     "mass": 68000,
-    "tensorFactor": 1.0,
-    "dragFactor": 5.5,
+    "tensorFactor": 0.2,
+    "dragFactor": 12,
     "gearTravelTime": 10,
     "flapsTravelTime": 3,
     "flapsSteps": 5,
@@ -136,9 +136,9 @@
           0
         ],
         "rotation": [
-          90,
           0,
-          90
+          0,
+          -90
         ],
         "scale": [
           1.67,
@@ -798,8 +798,8 @@
           }
         ],
         "suspension": {
-          "stiffness": 6.0,
-          "damping": 2.0
+          "stiffness": 2.2,
+          "damping": 0.4
         }
       },
       {
@@ -818,7 +818,7 @@
         "position": [
           0,
           0,
-          -0.61
+          -0.62
         ]
       },
       {
@@ -878,8 +878,8 @@
           ]
         ],
         "suspension": {
-          "stiffness": 55.0,
-          "damping": 5.0
+          "stiffness": 15.0,
+          "damping": 2.5
         }
       },
       {
@@ -948,8 +948,8 @@
           ]
         ],
         "suspension": {
-          "stiffness": 55.0,
-          "damping": 5.0
+          "stiffness": 15.0,
+          "damping": 2.5
         }
       },
       {
@@ -1154,28 +1154,28 @@
     ],
     "contactProperties": {
       "wheel": {
-        "frictionCoef": 5,
-        "dynamicFriction": 0.01,
+        "frictionCoef": 15,
+        "dynamicFriction": 0.05,
         "rollingFriction": 1e-05,
         "lockSpeed": 0.008,
-        "damping": 1.0
+        "damping": 0.5
       },
       "lightwheel": {
         "frictionCoef": 5,
         "dynamicFriction": 0.01,
         "rollingFriction": 1e-05,
         "lockSpeed": 0.008,
-        "damping": 1.0
+        "damping": 0.5
       },
       "frame": {
         "frictionCoef": 2,
         "dynamicFriction": 0.01,
-        "damping": 1.0
+        "damping": 0.5
       },
       "airfoil": {
         "frictionCoef": 2,
         "dynamicFriction": 0.01,
-        "damping": 1.0
+        "damping": 0.5
       }
     },
     "soundSet": "player",
@@ -1481,6 +1481,6 @@
       0.9,
       0.5
     ],
-    "comment": "Revised: corrected GLB-to-GeoFS root rotation; lowered nose gear and its visual node by about 0.62 m to align wheel contact heights; stabilized gear suspension and contact damping; restored normal inertia and reduced excessive global drag. COM remains at y=0.9 for the intended ~6-7% nose-gear static load."
+    "comment": "COM moved to ~6-7% nose-gear load (main gear y=-0.43, nose gear y=19.44)."
   }
 ]
