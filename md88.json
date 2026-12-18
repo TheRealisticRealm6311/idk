@@ -16,7 +16,7 @@
     "driveRatio": 0.25,
     "engineInertia": 1,
     "startupTime": 12,
-    "startAltitude": 1.65,
+    "startAltitude": 1.95,
     "startTilt": 0,
     "minimumSpeed": 135,
     "Vspeeds": {
@@ -148,8 +148,8 @@
         "points": {
           "centerOfMass": [
             0,
-            3.0,
-            0
+            0.9,
+            0.5
           ]
         }
       },
@@ -173,13 +173,28 @@
         "collisionPoints": [
           [
             0,
-            22.2,
-            1.5
+            22.0,
+            0.6
           ],
           [
             0,
-            -22.8,
-            5.9
+            19.4,
+            -0.2
+          ],
+          [
+            0,
+            -11.0,
+            -0.15
+          ],
+          [
+            0,
+            -14.5,
+            0.45
+          ],
+          [
+            0,
+            -18.5,
+            1.35
           ],
           [
             -15.8,
@@ -192,6 +207,21 @@
             0.5
           ],
           [
+            -2.7,
+            -12.5,
+            0.75
+          ],
+          [
+            2.7,
+            -12.5,
+            0.75
+          ],
+          [
+            0,
+            -22.8,
+            5.9
+          ],
+          [
             -4.5,
             -20.0,
             5.9
@@ -200,16 +230,6 @@
             4.5,
             -20.0,
             5.9
-          ],
-          [
-            0,
-            19.4,
-            0.5
-          ],
-          [
-            0,
-            -10.5,
-            0.5
           ]
         ],
         "animations": [
@@ -766,23 +786,20 @@
           [
             0,
             0,
-            -0.5
+            -0.79
           ]
         ],
         "animations": [
           {
             "type": "rotate",
             "axis": "Z",
-            "value": [
-              "yaw",
-              "steering"
-            ],
+            "value": "yaw",
             "ratio": 30
           }
         ],
         "suspension": {
-          "stiffness": 0.4,
-          "damping": 0.1
+          "stiffness": 2.2,
+          "damping": 0.4
         }
       },
       {
@@ -808,10 +825,7 @@
           {
             "type": "rotate",
             "axis": "Z",
-            "value": [
-              "yaw",
-              "steering"
-            ],
+            "value": "yaw",
             "ratio": -30
           }
         ]
@@ -855,12 +869,12 @@
           [
             0,
             0,
-            -0.5
+            -0.8
           ]
         ],
         "suspension": {
-          "stiffness": 3.0,
-          "damping": 0.4
+          "stiffness": 15.0,
+          "damping": 2.5
         }
       },
       {
@@ -925,12 +939,12 @@
           [
             0,
             0,
-            -0.5
+            -0.8
           ]
         ],
         "suspension": {
-          "stiffness": 3.0,
-          "damping": 0.4
+          "stiffness": 15.0,
+          "damping": 2.5
         }
       },
       {
@@ -1365,8 +1379,8 @@
         ],
         "position": [
           0.75,
-          18.6,
-          1.85
+          18.55,
+          2.1
         ],
         "orientation": [
           0,
@@ -1441,8 +1455,8 @@
       "Co-Pilot": {
         "position": [
           -0.44,
-          18.76,
-          1.8
+          18.7,
+          2.1
         ],
         "orientation": [
           0,
@@ -1456,6 +1470,12 @@
     "shadowBox": [
       26,
       26
-    ]
+    ],
+    "COM": [
+      0,
+      0.9,
+      0.5
+    ],
+    "comment": "COM moved to ~6-7% nose-gear load (main gear y=-0.43, nose gear y=19.44)."
   }
 ]
