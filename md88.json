@@ -16,7 +16,7 @@
     "driveRatio": 0.25,
     "engineInertia": 1,
     "startupTime": 12,
-    "startAltitude": 1.65,
+    "startAltitude": 1.66,
     "startTilt": 0,
     "minimumSpeed": 135,
     "Vspeeds": {
@@ -204,12 +204,12 @@
           [
             0,
             19.4,
-            -0.5
+            0.2
           ],
           [
             0,
             -10.5,
-            -0.6
+            0.2
           ]
         ],
         "animations": [
@@ -728,7 +728,6 @@
       },
       {
         "name": "gearFront",
-        "type": "none",
         "position": [
           0.02,
           19.44,
@@ -756,7 +755,7 @@
       {
         "name": "gearFrontSuspension",
         "type": "wheel",
-        "contactType": "lightwheel",
+        "contactType": "wheel",
         "parent": "gearFront",
         "position": [
           0,
@@ -782,7 +781,7 @@
           }
         ],
         "suspension": {
-          "stiffness": 8,
+          "stiffness": 2.0,
           "damping": 1.5
         }
       },
@@ -795,32 +794,30 @@
           {
             "type": "rotate",
             "axis": "Y",
+            "value": "gearPosition",
+            "ratio": -110
+          }
+        ]
+      },
+      {
+        "name": "noseGearSteerNode",
+        "parent": "noseGearNode",
+        "type": "none",
+        "node": "NoseGearStrut.001",
+        "animations": [
+          {
+            "type": "rotate",
+            "axis": "Z",
             "value": [
               "yaw",
               "steering"
             ],
-            "ratio": 30
-          },
-          {
-            "type": "rotate",
-            "axis": "Z",
-            "value": "gearPosition",
-            "valueRamp": [
-              0,
-              0,
-              0,
-              -25,
-              -60,
-              -90,
-              -110,
-              -110
-            ]
+            "ratio": -30
           }
         ]
       },
       {
         "name": "gearLeft",
-        "type": "none",
         "position": [
           -2.02,
           -0.43,
@@ -848,7 +845,7 @@
         "name": "gearLeftSuspension",
         "parent": "gearLeft",
         "type": "wheel",
-        "contactType": "lightwheel",
+        "contactType": "wheel",
         "position": [
           0,
           0,
@@ -862,8 +859,8 @@
           ]
         ],
         "suspension": {
-          "stiffness": 18,
-          "damping": 3
+          "stiffness": 5.0,
+          "damping": 2.5
         }
       },
       {
@@ -891,7 +888,6 @@
       },
       {
         "name": "gearRight",
-        "type": "none",
         "position": [
           2.15,
           -0.43,
@@ -919,7 +915,7 @@
         "name": "gearRightSuspension",
         "parent": "gearRight",
         "type": "wheel",
-        "contactType": "lightwheel",
+        "contactType": "wheel",
         "position": [
           0,
           0,
@@ -933,8 +929,8 @@
           ]
         ],
         "suspension": {
-          "stiffness": 18,
-          "damping": 3
+          "stiffness": 5.0,
+          "damping": 2.5
         }
       },
       {
@@ -1143,7 +1139,7 @@
         "dynamicFriction": 0.05,
         "rollingFriction": 1e-05,
         "lockSpeed": 0.008,
-        "damping": 1
+        "damping": 2
       },
       "lightwheel": {
         "frictionCoef": 5,
