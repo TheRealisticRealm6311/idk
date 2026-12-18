@@ -16,7 +16,7 @@
     "driveRatio": 0.25,
     "engineInertia": 1,
     "startupTime": 12,
-    "startAltitude": 1.66,
+    "startAltitude": 1.65,
     "startTilt": 0,
     "minimumSpeed": 135,
     "Vspeeds": {
@@ -148,7 +148,7 @@
         "points": {
           "centerOfMass": [
             0,
-            0,
+            3.0,
             0
           ]
         }
@@ -204,12 +204,12 @@
           [
             0,
             19.4,
-            0.2
+            0.5
           ],
           [
             0,
             -10.5,
-            0.2
+            0.5
           ]
         ],
         "animations": [
@@ -228,7 +228,7 @@
         "forceDirection": "Z",
         "points": {
           "forceSourcePoint": [
-            -7.6,
+            -7.7,
             -1.1,
             0.35
           ]
@@ -248,9 +248,9 @@
         "forceDirection": "Z",
         "points": {
           "forceSourcePoint": [
-            7.8,
+            7.7,
             -1.1,
-            0.4
+            0.35
           ]
         },
         "rotation": [
@@ -264,7 +264,7 @@
         "name": "aileronLeftPhys",
         "type": "airfoil",
         "position": [
-          -11.9,
+          -12.0,
           -4.9,
           0.4
         ],
@@ -464,7 +464,7 @@
           ]
         },
         "position": [
-          -6.3,
+          -6.4,
           -2.9,
           0.47
         ],
@@ -519,7 +519,7 @@
           ]
         },
         "position": [
-          6.5,
+          6.4,
           -2.9,
           0.47
         ],
@@ -729,7 +729,7 @@
       {
         "name": "gearFront",
         "position": [
-          0.02,
+          0,
           19.44,
           -0.28
         ],
@@ -755,7 +755,7 @@
       {
         "name": "gearFrontSuspension",
         "type": "wheel",
-        "contactType": "wheel",
+        "contactType": "lightwheel",
         "parent": "gearFront",
         "position": [
           0,
@@ -781,7 +781,7 @@
           }
         ],
         "suspension": {
-          "stiffness": 2.0,
+          "stiffness": 1.5,
           "damping": 1.5
         }
       },
@@ -819,7 +819,7 @@
       {
         "name": "gearLeft",
         "position": [
-          -2.02,
+          -2.08,
           -0.43,
           -0.84
         ],
@@ -845,7 +845,7 @@
         "name": "gearLeftSuspension",
         "parent": "gearLeft",
         "type": "wheel",
-        "contactType": "wheel",
+        "contactType": "lightwheel",
         "position": [
           0,
           0,
@@ -859,7 +859,7 @@
           ]
         ],
         "suspension": {
-          "stiffness": 5.0,
+          "stiffness": 4.0,
           "damping": 2.5
         }
       },
@@ -889,7 +889,7 @@
       {
         "name": "gearRight",
         "position": [
-          2.15,
+          2.08,
           -0.43,
           -0.84
         ],
@@ -915,7 +915,7 @@
         "name": "gearRightSuspension",
         "parent": "gearRight",
         "type": "wheel",
-        "contactType": "wheel",
+        "contactType": "lightwheel",
         "position": [
           0,
           0,
@@ -929,7 +929,7 @@
           ]
         ],
         "suspension": {
-          "stiffness": 5.0,
+          "stiffness": 4.0,
           "damping": 2.5
         }
       },
@@ -998,12 +998,12 @@
         "contrail": true,
         "points": {
           "forceSourcePoint": [
-            -2.67,
+            -2.73,
             -10.25,
             1.8
           ],
           "contrailAnchor": [
-            -2.67,
+            -2.73,
             -25.0,
             1.8
           ]
@@ -1032,12 +1032,12 @@
         "contrail": true,
         "points": {
           "forceSourcePoint": [
-            2.8,
+            2.73,
             -10.25,
             1.8
           ],
           "contrailAnchor": [
-            2.8,
+            2.73,
             -25.0,
             1.8
           ]
@@ -1356,17 +1356,17 @@
       },
       "cockpit": {
         "offsetBounds": [
-          -0.15,
-          0.4,
-          0,
+          -0.1,
           0.3,
           -0.2,
-          0.15
+          0.2,
+          -0.2,
+          0.1
         ],
         "position": [
           0.75,
-          18.75,
-          1.9
+          18.6,
+          1.85
         ],
         "orientation": [
           0,
@@ -1441,8 +1441,8 @@
       "Co-Pilot": {
         "position": [
           -0.44,
-          18.9,
-          1.85
+          18.76,
+          1.8
         ],
         "orientation": [
           0,
