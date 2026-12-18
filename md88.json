@@ -1,0 +1,319 @@
+{
+  "name": "McDonnell Douglas MD-88",
+  "id": 1023,
+  "multiplayer": true,
+  "mass": 52000,
+  "inertia": 1200000,
+  "startAltitude": 1.65,
+  "minimumSpeed": 38,
+  "zeroRPM": 2000,
+  "maxRPM": 10000,
+  "com": [0, 0, 0],
+  "shadowBox": [34, 46, 10],
+  "cameras": {
+    "cockpit": {
+      "position": [0.75, 18.8, 1.9],
+      "distance": 0,
+      "orientation": [0, -2, 0]
+    },
+    "follow": {
+      "position": [0, -48, 10],
+      "distance": 45
+    },
+    "orbit": {
+      "position": [0, -40, 8],
+      "distance": 40
+    }
+  },
+  "contactProperties": {
+    "wheel": {
+      "frictionCoef": 1.2,
+      "dynamicFriction": 0.9,
+      "rollingFriction": 0.015,
+      "damping": 0.8
+    },
+    "airframe": {
+      "frictionCoef": 2.0,
+      "dynamicFriction": 1.0,
+      "damping": 0.5
+    }
+  },
+  "collisionPoints": [
+    { "name": "nose", "position": [0.05, 22.25, 0.5] },
+    { "name": "tail", "position": [0.01, -22.8, 1.5] },
+    { "name": "leftWing", "position": [-15.68, -2.5, 0.4] },
+    { "name": "rightWing", "position": [15.81, -2.5, 0.4] },
+    { "name": "finTop", "position": [0.01, -18.5, 6.39] }
+  ],
+  "lights": [
+    { "name": "beaconTop", "type": "beacon", "position": [0, 3.0, 3.4], "color": [1, 0, 0] },
+    { "name": "beaconBottom", "type": "beacon", "position": [0, -2.0, -0.35], "color": [1, 0, 0] },
+    { "name": "navLeft", "type": "nav", "position": [-15.68, -3.2, 0.4], "color": [1, 0, 0] },
+    { "name": "navRight", "type": "nav", "position": [15.81, -3.2, 0.4], "color": [0, 1, 0] },
+    { "name": "strobeLeft", "type": "strobe", "position": [-15.68, -3.4, 0.4], "color": [1, 1, 1] },
+    { "name": "strobeRight", "type": "strobe", "position": [15.81, -3.4, 0.4], "color": [1, 1, 1] }
+  ],
+  "accessories": [],
+  "engines": [
+    {
+      "name": "engineLeft",
+      "thrust": 95000,
+      "position": [-2.67, -10.25, 1.8],
+      "reverseThrust": 0.45,
+      "thrustVector": [0, 1, 0]
+    },
+    {
+      "name": "engineRight",
+      "thrust": 95000,
+      "position": [2.81, -10.25, 1.8],
+      "reverseThrust": 0.45,
+      "thrustVector": [0, 1, 0]
+    }
+  ],
+  "parts": [
+    {
+      "name": "root",
+      "model": "MD-88 Remake (1) (1).glb",
+      "position": [0, 0, 0],
+      "rotation": [0, 0, 90],
+      "scale": 1.67
+    },
+    {
+      "name": "noseGear",
+      "parent": "root",
+      "contactProperties": "wheel",
+      "collisionPoints": [[0.02, 19.44, -1.65]],
+      "restitution": 0.1,
+      "brake": false,
+      "steer": true,
+      "steerMax": 65,
+      "animations": [
+        {
+          "type": "rotate",
+          "axis": "Z",
+          "value": "gearPosition",
+          "ratio": 90,
+          "node": "NoseGearStrut"
+        }
+      ]
+    },
+    {
+      "name": "leftMainGear",
+      "parent": "root",
+      "contactProperties": "wheel",
+      "collisionPoints": [[-2.02, -0.43, -1.65]],
+      "restitution": 0.1,
+      "brake": true,
+      "animations": [
+        {
+          "type": "rotate",
+          "axis": "X",
+          "value": "gearPosition",
+          "ratio": -90,
+          "node": "LeftGearStrut"
+        }
+      ]
+    },
+    {
+      "name": "rightMainGear",
+      "parent": "root",
+      "contactProperties": "wheel",
+      "collisionPoints": [[2.15, -0.43, -1.65]],
+      "restitution": 0.1,
+      "brake": true,
+      "animations": [
+        {
+          "type": "rotate",
+          "axis": "X",
+          "value": "gearPosition",
+          "ratio": 90,
+          "node": "RightGearStrut"
+        }
+      ]
+    },
+    {
+      "name": "wings",
+      "parent": "root",
+      "liftFactor": 3.5,
+      "dragFactor": 0.08,
+      "stallAngle": 15,
+      "position": [0, -1.05, 0.4]
+    },
+    {
+      "name": "leftAileron",
+      "parent": "root",
+      "forceSourcePoint": [-11.92, -4.86, 0.43],
+      "area": 3.0,
+      "dragFactor": 0.1,
+      "liftFactor": 1.2,
+      "animations": [
+        {
+          "type": "rotate",
+          "axis": "Z",
+          "value": "roll",
+          "ratio": -22,
+          "node": "LeftAileron"
+        }
+      ]
+    },
+    {
+      "name": "rightAileron",
+      "parent": "root",
+      "forceSourcePoint": [12.06, -4.86, 0.43],
+      "area": 3.0,
+      "dragFactor": 0.1,
+      "liftFactor": 1.2,
+      "animations": [
+        {
+          "type": "rotate",
+          "axis": "Z",
+          "value": "roll",
+          "ratio": 22,
+          "node": "LeftAileron.001"
+        }
+      ]
+    },
+    {
+      "name": "flaps",
+      "parent": "root",
+      "liftFactor": 1.8,
+      "dragFactor": 0.25,
+      "animations": [
+        {
+          "type": "rotate",
+          "axis": "Z",
+          "value": "flapsPosition",
+          "ratio": -35,
+          "node": "LeftFlap"
+        },
+        {
+          "type": "rotate",
+          "axis": "Z",
+          "value": "flapsPosition",
+          "ratio": -35,
+          "node": "LeftFlap.001"
+        },
+        {
+          "type": "rotate",
+          "axis": "Z",
+          "value": "flapsPosition",
+          "ratio": -35,
+          "node": "LeftFlap.002"
+        },
+        {
+          "type": "rotate",
+          "axis": "Z",
+          "value": "flapsPosition",
+          "ratio": -35,
+          "node": "LeftFlap.003"
+        }
+      ]
+    },
+    {
+      "name": "spoilers",
+      "parent": "root",
+      "dragFactor": 0.6,
+      "animations": [
+        {
+          "type": "rotate",
+          "axis": "Z",
+          "value": "airbrakesPosition",
+          "ratio": 45,
+          "node": "LeftSpoiler1"
+        },
+        {
+          "type": "rotate",
+          "axis": "Z",
+          "value": "airbrakesPosition",
+          "ratio": 45,
+          "node": "LeftSpoiler2"
+        },
+        {
+          "type": "rotate",
+          "axis": "Z",
+          "value": "airbrakesPosition",
+          "ratio": 45,
+          "node": "LeftSpoiler1.001"
+        },
+        {
+          "type": "rotate",
+          "axis": "Z",
+          "value": "airbrakesPosition",
+          "ratio": 45,
+          "node": "LeftSpoiler2.001"
+        }
+      ]
+    },
+    {
+      "name": "elevator",
+      "parent": "root",
+      "forceSourcePoint": [0, -20.79, 5.9],
+      "area": 6.5,
+      "liftFactor": 1.8,
+      "animations": [
+        {
+          "type": "rotate",
+          "axis": "Z",
+          "value": "pitch",
+          "ratio": 25,
+          "node": "LeftElevator"
+        },
+        {
+          "type": "rotate",
+          "axis": "Z",
+          "value": "pitch",
+          "ratio": 25,
+          "node": "LeftElevator.001"
+        }
+      ]
+    },
+    {
+      "name": "rudder",
+      "parent": "root",
+      "forceSourcePoint": [0, -17.68, 3.66],
+      "area": 5.5,
+      "liftFactor": 1.5,
+      "animations": [
+        {
+          "type": "rotate",
+          "axis": "Y",
+          "value": "yaw",
+          "ratio": 25,
+          "node": "Rudder"
+        }
+      ]
+    },
+    {
+      "name": "engineFans",
+      "parent": "root",
+      "animations": [
+        {
+          "type": "rotate",
+          "axis": "X",
+          "value": "rpm",
+          "ratio": 0.1,
+          "node": "LeftEngineFan"
+        },
+        {
+          "type": "rotate",
+          "axis": "X",
+          "value": "rpm",
+          "ratio": 0.1,
+          "node": "LeftEngineFan.001"
+        }
+      ]
+    }
+  ],
+  "instruments": {
+    "altimeter": { "type": "default" },
+    "airspeed": { "type": "default" },
+    "attitude": { "type": "default" },
+    "heading": { "type": "default" },
+    "vario": { "type": "default" },
+    "throttle": { "type": "default" },
+    "flaps": { "type": "default" },
+    "gear": { "type": "default" },
+    "brakes": { "type": "default" }
+  },
+  "sounds": []
+}
